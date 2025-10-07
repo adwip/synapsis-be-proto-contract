@@ -1,0 +1,14 @@
+syntax="proto3";
+
+option go_package = "/model/notification_service";
+
+message MailNotificationRequest {
+    string to = 1;
+    string subject = 2;
+    string body = 3;
+}
+
+message MailNotificationResponse {
+    bool success = 1;
+    string message = 2;
+}

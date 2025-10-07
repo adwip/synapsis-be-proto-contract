@@ -1,0 +1,9 @@
+syntax="proto3";
+
+option go_package = "/model/notification_service";
+
+import "notification_service/send_mail_notification.proto";
+
+service NotificationService{
+    rpc SendMailNotification (MailNotificationRequest) returns (MailNotificationResponse);
+}

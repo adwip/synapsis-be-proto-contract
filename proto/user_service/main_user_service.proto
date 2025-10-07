@@ -1,0 +1,9 @@
+syntax="proto3";
+
+option go_package = "/model/user_service";
+
+import "user_service/get_user.proto";
+
+service UserService{
+    rpc GetUser (GetUserRequest) returns (GetUserResponse);
+}

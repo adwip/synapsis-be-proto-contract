@@ -1,0 +1,13 @@
+syntax="proto3";
+
+option go_package = "/model/inventory_service";
+
+import "inventory_service/product_status.proto";
+import "inventory_service/add_product.proto";
+import "inventory_service/update_product.proto";
+
+service InventoryService{
+    rpc GetProductStatus (ProductStatusRequest) returns (ProductStatusResponse);
+    rpc AddProduct (AddProductRequest) returns (AddProductResponse);
+    rpc UpdateProduct (UpdateProductRequest) returns (UpdateProductResponse);
+}

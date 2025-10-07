@@ -1,0 +1,14 @@
+syntax="proto3";
+
+option go_package =  "/model/inventory_service";
+
+message UpdateProductRequest {
+    string id = 1;
+    string name = 2;
+    int32 quantity = 3;
+    string status = 4;
+}
+
+message UpdateProductResponse {
+    string id = 1;
+}
